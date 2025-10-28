@@ -1,0 +1,19 @@
+.tile {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.tile.alive {
+    background-color: #000;
+}
+
+.tile.dead {
+    background-color: #fff;
+}
+
+.tile:hover {
+    opacity: 0.7;
+}
